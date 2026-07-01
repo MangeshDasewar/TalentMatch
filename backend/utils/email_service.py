@@ -4,8 +4,8 @@ from email.mime.text import MIMEText
 from email.mime.multipart import MIMEMultipart
 
 
-EMAIL_ADDRESS = "talentmatchrecruitment7@gmail.com"
-EMAIL_PASSWORD = "nsuu hibj xqyv ndbp"
+EMAIL_ADDRESS = "your mail"
+EMAIL_PASSWORD = "pass"
 
 
 def send_email(
